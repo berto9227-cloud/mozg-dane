@@ -1,0 +1,3019 @@
+[
+ {
+  "sid": "allw",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ETFSP500",
+    0.3,
+    311.7,
+    "2026-11-30"
+   ],
+   [
+    "ETFBTBSP",
+    0.55,
+    229.7,
+    "2026-11-30"
+   ],
+   [
+    "ETCGLDRMAU",
+    0.15,
+    147.8,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ETFSP500",
+    "stała waga 30%"
+   ],
+   [
+    "ETFBTBSP",
+    "stała waga 55%"
+   ],
+   [
+    "ETCGLDRMAU",
+    "stała waga 15%"
+   ]
+  ],
+  "prev": "2a029229f7d4e403e8f30c7e0ea1d2c603528667379ead5d3b127f653c1a6d46",
+  "hash": "31c432ed9f80212da142ef598577b563b9ea10c39478259aa47867468d4f296e"
+ },
+ {
+  "sid": "canslim",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "WAS",
+    0.125,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "ALE",
+    0.125,
+    67.8,
+    "2026-11-30"
+   ],
+   [
+    "BFT",
+    0.125,
+    6845,
+    "2026-11-30"
+   ],
+   [
+    "CMP",
+    0.125,
+    97.6,
+    "2026-11-30"
+   ],
+   [
+    "LPP",
+    0.125,
+    28120,
+    "2026-11-30"
+   ],
+   [
+    "MBK",
+    0.125,
+    1607.5,
+    "2026-11-30"
+   ],
+   [
+    "CBF",
+    0.125,
+    214.4,
+    "2026-11-30"
+   ],
+   [
+    "OPN",
+    0.125,
+    103,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "WAS",
+    "zysk kw. +229% r/r, siła 12 mies. +519%"
+   ],
+   [
+    "ALE",
+    "zysk kw. +45% r/r, siła 12 mies. +112%"
+   ],
+   [
+    "BFT",
+    "zysk kw. +34% r/r, siła 12 mies. +101%"
+   ],
+   [
+    "CMP",
+    "zysk kw. +28% r/r, siła 12 mies. +80%"
+   ],
+   [
+    "LPP",
+    "zysk kw. +64% r/r, siła 12 mies. +69%"
+   ],
+   [
+    "MBK",
+    "zysk kw. +30% r/r, siła 12 mies. +54%"
+   ],
+   [
+    "CBF",
+    "zysk kw. +85% r/r, siła 12 mies. +24%"
+   ],
+   [
+    "OPN",
+    "zysk kw. +215% r/r, siła 12 mies. +19%"
+   ]
+  ],
+  "prev": "49715cb3ad8a2372951684b08e8f0ed752525221a5bd40ae2195e4624d3b3e0c",
+  "hash": "9eff434285b1ee0733b77fdecf41ce27f90c8b107a6c04a606c17549bf349864"
+ },
+ {
+  "sid": "dogs",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "PEO",
+    0.125,
+    249,
+    "2026-11-30"
+   ],
+   [
+    "PZU",
+    0.125,
+    69,
+    "2026-11-30"
+   ],
+   [
+    "EBP",
+    0.125,
+    744.6,
+    "2026-11-30"
+   ],
+   [
+    "PKN",
+    0.125,
+    121.56,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.125,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "OPL",
+    0.125,
+    16.805,
+    "2026-11-30"
+   ],
+   [
+    "LPP",
+    0.125,
+    28120,
+    "2026-11-30"
+   ],
+   [
+    "ZAB",
+    0.125,
+    31.52,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "PEO",
+    "stopa dywidendy 7,9% (jedna z 20 największych)"
+   ],
+   [
+    "PZU",
+    "stopa dywidendy 7,0% (jedna z 20 największych)"
+   ],
+   [
+    "EBP",
+    "stopa dywidendy 6,7% (jedna z 20 największych)"
+   ],
+   [
+    "PKN",
+    "stopa dywidendy 6,6% (jedna z 20 największych)"
+   ],
+   [
+    "MOL",
+    "stopa dywidendy 6,1% (jedna z 20 największych)"
+   ],
+   [
+    "OPL",
+    "stopa dywidendy 3,6% (jedna z 20 największych)"
+   ],
+   [
+    "LPP",
+    "stopa dywidendy 3,2% (jedna z 20 największych)"
+   ],
+   [
+    "ZAB",
+    "stopa dywidendy 1,7% (jedna z 20 największych)"
+   ]
+  ],
+  "prev": "863f609739d8d8a0dce7bdc3b442d4f5d333515e2b10f5002d639895dd22cbba",
+  "hash": "3d58ac28e23bf251291469aa3e45c086558b05f4b3c93932d7b4e9fc9338dce7"
+ },
+ {
+  "sid": "dual",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ETFBW20TR",
+    1,
+    85.22,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ETFBW20TR",
+    "12 mies.: ETFBW20TR +43%, ETFSP500 +22%, ETFBTBSP +2%"
+   ]
+  ],
+  "prev": "2a2ffe3ab7fe83c222d772b48973794c744996f216b38b417f018ebfa9db7bde",
+  "hash": "af24ff7b7ac519e89cab8130c3bae79703e013b82ef1dc3e1b3385adacdb9f58"
+ },
+ {
+  "sid": "duet",
+  "ym": "2026-12",
+  "d": "2026-12-22",
+  "pxd": "2026-12-21",
+  "gen": "2026-12-22T07:02:01+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ALE",
+    0.0625,
+    73.4,
+    "2026-12-21"
+   ],
+   [
+    "CDR",
+    0.0625,
+    311.5,
+    "2026-12-21"
+   ],
+   [
+    "ACP",
+    0.0625,
+    257,
+    "2026-12-21"
+   ],
+   [
+    "MBR",
+    0.0625,
+    479,
+    "2026-12-21"
+   ],
+   [
+    "GPP",
+    0.0625,
+    60.4,
+    "2026-12-21"
+   ],
+   [
+    "1AT",
+    0.0625,
+    65.3,
+    "2026-12-21"
+   ],
+   [
+    "ZEP",
+    0.0625,
+    24.9,
+    "2026-12-21"
+   ],
+   [
+    "KGH",
+    0.0625,
+    240,
+    "2026-12-21"
+   ],
+   [
+    "PGE",
+    0.0625,
+    16.1,
+    "2026-12-21"
+   ],
+   [
+    "XTB",
+    0.0625,
+    115.36,
+    "2026-12-21"
+   ],
+   [
+    "ASB",
+    0.0625,
+    164.5,
+    "2026-12-21"
+   ],
+   [
+    "MRB",
+    0.0625,
+    14.39,
+    "2026-12-21"
+   ],
+   [
+    "MCI",
+    0.0625,
+    28,
+    "2026-12-21"
+   ],
+   [
+    "UNT",
+    0.0625,
+    162,
+    "2026-12-21"
+   ],
+   [
+    "MRC",
+    0.0625,
+    56.1,
+    "2026-12-21"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.0625,
+    84.58,
+    "2026-12-21"
+   ]
+  ],
+  "why": [
+   [
+    "ALE",
+    "na rocznym maksimum, obrót 327,6 mln zł dziennie · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +15%"
+   ],
+   [
+    "CDR",
+    "na rocznym maksimum, obrót 80,8 mln zł dziennie"
+   ],
+   [
+    "ACP",
+    "na rocznym maksimum, obrót 37,8 mln zł dziennie · raport 2026/Q3 z 26.11.26: zysk netto +32% r/r, kurs od publikacji +16%"
+   ],
+   [
+    "MBR",
+    "na rocznym maksimum, obrót 2,2 mln zł dziennie"
+   ],
+   [
+    "GPP",
+    "na rocznym maksimum, obrót 1,2 mln zł dziennie"
+   ],
+   [
+    "1AT",
+    "na rocznym maksimum, obrót 898 tys. zł dziennie · raport 2026/Q3 z 26.11.26: zysk netto +102% r/r, kurs od publikacji +7%"
+   ],
+   [
+    "ZEP",
+    "na rocznym maksimum, obrót 992 tys. zł dziennie"
+   ],
+   [
+    "KGH",
+    "raport 2026/Q3 z 18.11.26: zysk netto +347% r/r, kurs od publikacji −3%"
+   ],
+   [
+    "PGE",
+    "raport 2026/Q3 z 24.11.26: zysk netto +444% r/r, kurs od publikacji +7%"
+   ],
+   [
+    "XTB",
+    "raport 2026/Q3 z 20.11.26: zysk netto +301% r/r, kurs od publikacji +5%"
+   ],
+   [
+    "ASB",
+    "raport 2026/Q3 z 05.11.26: zysk netto +363% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "MRB",
+    "raport 2026/Q3 z 26.11.26: zysk netto +351% r/r, kurs od publikacji +25%"
+   ],
+   [
+    "MCI",
+    "raport 2026/Q3 z 17.11.26: zysk netto +4282% r/r, kurs od publikacji +1%"
+   ],
+   [
+    "UNT",
+    "raport 2026/Q3 z 18.11.26: zysk netto +948% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "MRC",
+    "raport 2026/Q3 z 30.11.26: zysk netto +510% r/r, kurs od publikacji −6%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "7d2de31ec9fccf86a1f952ddbb19d4ec9d74192e6615ac5036989c809f7bf8e0"
+ },
+ {
+  "sid": "dywid",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "GPP",
+    0.125,
+    52.9,
+    "2026-11-30"
+   ],
+   [
+    "FRO",
+    0.125,
+    28.2,
+    "2026-11-30"
+   ],
+   [
+    "STX",
+    0.125,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "BHW",
+    0.125,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.125,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "DVL",
+    0.125,
+    8.38,
+    "2026-11-30"
+   ],
+   [
+    "KRU",
+    0.125,
+    317.6,
+    "2026-11-30"
+   ],
+   [
+    "TXT",
+    0.125,
+    42.3,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "GPP",
+    "wynik 82, zwrot +20%/rok, strefa 1, dywidenda 5,7%"
+   ],
+   [
+    "FRO",
+    "wynik 81, zwrot +9%/rok, MoS +15%, dywidenda 8,4%"
+   ],
+   [
+    "STX",
+    "wynik 81, zwrot +134%/rok, strefa 3, dywidenda 70,0%"
+   ],
+   [
+    "BHW",
+    "wynik 78, zwrot +18%/rok, strefa 1, dywidenda 10,8%"
+   ],
+   [
+    "MOL",
+    "wynik 76, zwrot +6%/rok, MoS +12%, dywidenda 6,1%"
+   ],
+   [
+    "DVL",
+    "wynik 75, zwrot +7%/rok, strefa 1, dywidenda 8,7%"
+   ],
+   [
+    "KRU",
+    "wynik 72, zwrot +21%/rok, strefa 1, dywidenda 6,3%"
+   ],
+   [
+    "TXT",
+    "wynik 71, zwrot +30%/rok, strefa 1, dywidenda 10,1%"
+   ]
+  ],
+  "prev": "cd52ac8721b049005ee0e563a93c43a0824cf5977e9f1b5c97526daf9703483b",
+  "hash": "883ae7b6ba9f08f1d591ece52f1ca93a6dca0dac71964aa0214c04597fdfa368"
+ },
+ {
+  "sid": "fscore",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KGN",
+    0.125,
+    103,
+    "2026-11-30"
+   ],
+   [
+    "MCI",
+    0.125,
+    27,
+    "2026-11-30"
+   ],
+   [
+    "STX",
+    0.125,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "AGO",
+    0.125,
+    12,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.125,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "UNT",
+    0.125,
+    151.4,
+    "2026-11-30"
+   ],
+   [
+    "APT",
+    0.125,
+    22.6,
+    "2026-11-30"
+   ],
+   [
+    "KGH",
+    0.125,
+    253.65,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "KGN",
+    "F-score 9/9, cena/wart. księgowa 0,55"
+   ],
+   [
+    "MCI",
+    "F-score 7/8 (uproszczony), cena/wart. księgowa 0,67"
+   ],
+   [
+    "STX",
+    "F-score 8/9, cena/wart. księgowa 0,74"
+   ],
+   [
+    "AGO",
+    "F-score 7/9, cena/wart. księgowa 0,82"
+   ],
+   [
+    "MOL",
+    "F-score 8/9, cena/wart. księgowa 0,83"
+   ],
+   [
+    "UNT",
+    "F-score 7/9, cena/wart. księgowa 0,86"
+   ],
+   [
+    "APT",
+    "F-score 9/9, cena/wart. księgowa 1,10"
+   ],
+   [
+    "KGH",
+    "F-score 8/9, cena/wart. księgowa 1,22"
+   ]
+  ],
+  "prev": "bfa0de5b33d1df2756ab16d48758664f3fc712eece2f7237d0e51c1ab378c23b",
+  "hash": "e47d4154a208666abdad29fd874948429eca968421e3675fb2749437f1fae470"
+ },
+ {
+  "sid": "global",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "GS",
+    0.1667,
+    3404.5,
+    "2026-11-30"
+   ],
+   [
+    "CVS",
+    0.1667,
+    338.45,
+    "2026-11-30"
+   ],
+   [
+    "EIX",
+    0.1667,
+    257.62,
+    "2026-11-30"
+   ],
+   [
+    "ZTS",
+    0.1667,
+    333.73,
+    "2026-11-30"
+   ],
+   [
+    "BMY",
+    0.1667,
+    254.95,
+    "2026-11-30"
+   ],
+   [
+    "PYPL",
+    0.1667,
+    242.52,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "GS",
+    "wynik 77, zwrot +11%/rok, strefa 1"
+   ],
+   [
+    "CVS",
+    "wynik 77, zwrot +14%/rok, strefa 1"
+   ],
+   [
+    "EIX",
+    "wynik 75, zwrot +20%/rok, strefa 2"
+   ],
+   [
+    "ZTS",
+    "wynik 74, zwrot +11%/rok, strefa 1"
+   ],
+   [
+    "BMY",
+    "wynik 73, zwrot +7%/rok, strefa 1"
+   ],
+   [
+    "PYPL",
+    "wynik 70, zwrot +4%/rok, strefa 1"
+   ]
+  ],
+  "prev": "7e16fec4bf9cca8a17345bdb7cace178c66bc71da37ffe3f7d4247f1d84f2c20",
+  "hash": "2aec9892c056ba2658ce30d275f92a9036da77eb8966f60e58f4388c96d43546"
+ },
+ {
+  "sid": "graham",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "STX",
+    0.125,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "UNT",
+    0.125,
+    151.4,
+    "2026-11-30"
+   ],
+   [
+    "VOT",
+    0.125,
+    39.95,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.125,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "KRU",
+    0.125,
+    317.6,
+    "2026-11-30"
+   ],
+   [
+    "PKN",
+    0.125,
+    121.56,
+    "2026-11-30"
+   ],
+   [
+    "PCR",
+    0.125,
+    60,
+    "2026-11-30"
+   ],
+   [
+    "NTT",
+    0.125,
+    24.8,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "STX",
+    "C/Z 3,8, C/WK 0,74, iloczyn 2,8"
+   ],
+   [
+    "UNT",
+    "C/Z 4,1, C/WK 0,86, iloczyn 3,5"
+   ],
+   [
+    "VOT",
+    "C/Z 4,1, C/WK 1,27, iloczyn 5,2"
+   ],
+   [
+    "MOL",
+    "C/Z 6,7, C/WK 0,83, iloczyn 5,6"
+   ],
+   [
+    "KRU",
+    "C/Z 6,5, C/WK 1,07, iloczyn 6,9"
+   ],
+   [
+    "PKN",
+    "C/Z 8,9, C/WK 0,95, iloczyn 8,5"
+   ],
+   [
+    "PCR",
+    "C/Z 10,8, C/WK 0,86, iloczyn 9,3"
+   ],
+   [
+    "NTT",
+    "C/Z 7,3, C/WK 1,29, iloczyn 9,4"
+   ]
+  ],
+  "prev": "862e031572020eb5157c44f6c9e68d100e4ac20223dc2a435b6f2a9403f90077",
+  "hash": "d823485e10813ff7c75079652c20517402fffbe4be144d3e5657b5d85104f357"
+ },
+ {
+  "sid": "gt",
+  "ym": "2026-12",
+  "d": "2026-12-02",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "NTT",
+    0.125,
+    24.8,
+    "2026-11-30"
+   ],
+   [
+    "WAS",
+    0.125,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "ASB",
+    0.125,
+    154.7,
+    "2026-11-30"
+   ],
+   [
+    "ACT",
+    0.125,
+    65,
+    "2026-11-30"
+   ],
+   [
+    "TOA",
+    0.125,
+    13.84,
+    "2026-11-30"
+   ],
+   [
+    "ALE",
+    0.125,
+    67.8,
+    "2026-11-30"
+   ],
+   [
+    "CLD",
+    0.125,
+    115.5,
+    "2026-11-30"
+   ],
+   [
+    "KGN",
+    0.125,
+    103,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "NTT",
+    "wynik 87, zwrot +37%/rok, strefa 3"
+   ],
+   [
+    "WAS",
+    "wynik 56, zwrot −13%/rok, MoS −12%"
+   ],
+   [
+    "ASB",
+    "wynik 43, zwrot −36%/rok, MoS −64%"
+   ],
+   [
+    "ACT",
+    "wynik 52, zwrot −23%/rok, MoS −12%"
+   ],
+   [
+    "TOA",
+    "wynik 60, zwrot −11%/rok, MoS −0%"
+   ],
+   [
+    "ALE",
+    "wynik 46, zwrot −38%/rok, MoS −119%"
+   ],
+   [
+    "CLD",
+    "wynik 53, zwrot −26%/rok, MoS −57%"
+   ],
+   [
+    "KGN",
+    "wynik 86, zwrot +21%/rok, strefa 3"
+   ]
+  ],
+  "prev": "START",
+  "hash": "39d7402d14835a88a28ee5fcbec8178c5a38a23ddb1c65dfb47fa14fcbe6d859"
+ },
+ {
+  "sid": "gtmix",
+  "ym": "2026-12",
+  "d": "2026-12-02",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "NTT",
+    0.1,
+    24.8,
+    "2026-11-30"
+   ],
+   [
+    "WAS",
+    0.1,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "ASB",
+    0.1,
+    154.7,
+    "2026-11-30"
+   ],
+   [
+    "CAH",
+    0.1,
+    1152.59,
+    "2026-11-30"
+   ],
+   [
+    "OMC",
+    0.1,
+    371.31,
+    "2026-11-30"
+   ],
+   [
+    "ALL",
+    0.1,
+    1091.7,
+    "2026-11-30"
+   ],
+   [
+    "ACT",
+    0.1,
+    65,
+    "2026-11-30"
+   ],
+   [
+    "DLTR",
+    0.1,
+    604.07,
+    "2026-11-30"
+   ],
+   [
+    "PLTR",
+    0.1,
+    711,
+    "2026-11-30"
+   ],
+   [
+    "MMM",
+    0.1,
+    779.67,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "NTT",
+    "GPW · siła sygnału 4,1 odch. std. ponad średnią rynku · nos: trend kursu 6 mies., trend kursu 12 mies."
+   ],
+   [
+    "WAS",
+    "GPW · siła sygnału 3,6 odch. std. ponad średnią rynku · nos: trend kursu 12 mies., trend kursu 6 mies."
+   ],
+   [
+    "ASB",
+    "GPW · siła sygnału 3,2 odch. std. ponad średnią rynku · nos: trend kursu 12 mies., trend kursu 6 mies."
+   ],
+   [
+    "CAH",
+    "USA · siła sygnału 2,7 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ],
+   [
+    "OMC",
+    "USA · siła sygnału 2,7 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ],
+   [
+    "ALL",
+    "USA · siła sygnału 2,7 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ],
+   [
+    "ACT",
+    "GPW · siła sygnału 2,6 odch. std. ponad średnią rynku · nos: trend kursu 6 mies., trend kursu 12 mies."
+   ],
+   [
+    "DLTR",
+    "USA · siła sygnału 2,5 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ],
+   [
+    "PLTR",
+    "USA · siła sygnału 2,5 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ],
+   [
+    "MMM",
+    "USA · siła sygnału 2,4 odch. std. ponad średnią rynku · nos: zyski nie zawsze dodatnie, trend kursu 6 mies."
+   ]
+  ],
+  "prev": "START",
+  "hash": "b1123c0ec471ee67538a4e4b1bfdcf3e6ea29fdb8664ce40da5324a15101a745"
+ },
+ {
+  "sid": "gtus",
+  "ym": "2026-12",
+  "d": "2026-12-02",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CAH",
+    0.125,
+    1152.59,
+    "2026-11-30"
+   ],
+   [
+    "OMC",
+    0.125,
+    371.31,
+    "2026-11-30"
+   ],
+   [
+    "ALL",
+    0.125,
+    1091.7,
+    "2026-11-30"
+   ],
+   [
+    "DLTR",
+    0.125,
+    604.07,
+    "2026-11-30"
+   ],
+   [
+    "PLTR",
+    0.125,
+    711,
+    "2026-11-30"
+   ],
+   [
+    "MMM",
+    0.125,
+    779.67,
+    "2026-11-30"
+   ],
+   [
+    "BRKB",
+    0.125,
+    2355.31,
+    "2026-11-30"
+   ],
+   [
+    "CINF",
+    0.125,
+    779.06,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CAH",
+    "wynik 27, zwrot −34%/rok, MoS −83%"
+   ],
+   [
+    "OMC",
+    "wynik 22, zwrot −32%/rok, MoS −75%"
+   ],
+   [
+    "ALL",
+    "wynik 72, zwrot +15%/rok, strefa 2"
+   ],
+   [
+    "DLTR",
+    "wynik 54, zwrot −6%/rok, MoS +5%"
+   ],
+   [
+    "PLTR",
+    "wynik 30, zwrot −75%/rok, MoS −1139%"
+   ],
+   [
+    "MMM",
+    "wynik 35, zwrot −21%/rok, MoS −33%"
+   ],
+   [
+    "BRKB",
+    "wynik 70, zwrot +9%/rok, strefa 1"
+   ],
+   [
+    "CINF",
+    "wynik 60, zwrot −0%/rok, MoS +5%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "2f4c6cff74327e34c281213177ef3c7591b7fdcafd64e37aa2e4e6324d7223ce"
+ },
+ {
+  "sid": "hamulec",
+  "ym": "2026-12",
+  "d": "2026-12-22",
+  "pxd": "2026-12-21",
+  "gen": "2026-12-22T07:02:01+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KGH",
+    0.125,
+    240,
+    "2026-12-21"
+   ],
+   [
+    "PGE",
+    0.125,
+    16.1,
+    "2026-12-21"
+   ],
+   [
+    "XTB",
+    0.125,
+    115.36,
+    "2026-12-21"
+   ],
+   [
+    "ASB",
+    0.125,
+    164.5,
+    "2026-12-21"
+   ],
+   [
+    "MRB",
+    0.125,
+    14.39,
+    "2026-12-21"
+   ],
+   [
+    "MCI",
+    0.125,
+    28,
+    "2026-12-21"
+   ],
+   [
+    "UNT",
+    0.125,
+    162,
+    "2026-12-21"
+   ],
+   [
+    "MRC",
+    0.125,
+    56.1,
+    "2026-12-21"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "KGH",
+    "raport 2026/Q3 z 18.11.26: zysk netto +347% r/r, kurs od publikacji −3%"
+   ],
+   [
+    "PGE",
+    "raport 2026/Q3 z 24.11.26: zysk netto +444% r/r, kurs od publikacji +7%"
+   ],
+   [
+    "XTB",
+    "raport 2026/Q3 z 20.11.26: zysk netto +301% r/r, kurs od publikacji +5%"
+   ],
+   [
+    "ASB",
+    "raport 2026/Q3 z 05.11.26: zysk netto +363% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "MRB",
+    "raport 2026/Q3 z 26.11.26: zysk netto +351% r/r, kurs od publikacji +25%"
+   ],
+   [
+    "MCI",
+    "raport 2026/Q3 z 17.11.26: zysk netto +4282% r/r, kurs od publikacji +1%"
+   ],
+   [
+    "UNT",
+    "raport 2026/Q3 z 18.11.26: zysk netto +948% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "MRC",
+    "raport 2026/Q3 z 30.11.26: zysk netto +510% r/r, kurs od publikacji −6%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "1fa351008f5dd8b753ffe51154af1997d48be6c7ce3ea75869be41f11fc3c278"
+ },
+ {
+  "sid": "lowvol",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KER",
+    0.125,
+    19.62,
+    "2026-11-30"
+   ],
+   [
+    "1AT",
+    0.125,
+    62.6,
+    "2026-11-30"
+   ],
+   [
+    "MCI",
+    0.125,
+    27,
+    "2026-11-30"
+   ],
+   [
+    "BHW",
+    0.125,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "PZU",
+    0.125,
+    69,
+    "2026-11-30"
+   ],
+   [
+    "MBR",
+    0.125,
+    436,
+    "2026-11-30"
+   ],
+   [
+    "AMC",
+    0.125,
+    41.9,
+    "2026-11-30"
+   ],
+   [
+    "PLW",
+    0.125,
+    241,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "KER",
+    "zmienność 18% rocznie"
+   ],
+   [
+    "1AT",
+    "zmienność 19% rocznie"
+   ],
+   [
+    "MCI",
+    "zmienność 20% rocznie"
+   ],
+   [
+    "BHW",
+    "zmienność 21% rocznie"
+   ],
+   [
+    "PZU",
+    "zmienność 21% rocznie"
+   ],
+   [
+    "MBR",
+    "zmienność 23% rocznie"
+   ],
+   [
+    "AMC",
+    "zmienność 23% rocznie"
+   ],
+   [
+    "PLW",
+    "zmienność 23% rocznie"
+   ]
+  ],
+  "prev": "9d97e6ebd1d8eb26108679083bae201c2026e71f369949409351608486696952",
+  "hash": "f858c84f92d9e5d90b1b19cdde96c6d0d557db6b4c3c2bf2883ffb5722d8df34"
+ },
+ {
+  "sid": "magic",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CRJ",
+    0.125,
+    353,
+    "2026-11-30"
+   ],
+   [
+    "TXT",
+    0.125,
+    42.3,
+    "2026-11-30"
+   ],
+   [
+    "WAS",
+    0.125,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "PXM",
+    0.125,
+    6.64,
+    "2026-11-30"
+   ],
+   [
+    "PLW",
+    0.125,
+    241,
+    "2026-11-30"
+   ],
+   [
+    "NWG",
+    0.125,
+    80,
+    "2026-11-30"
+   ],
+   [
+    "ASB",
+    0.125,
+    154.7,
+    "2026-11-30"
+   ],
+   [
+    "KGH",
+    0.125,
+    253.65,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CRJ",
+    "EBIT/EV 20,7% (miejsce 2), zwrot z kapitału 48% (miejsce 13)"
+   ],
+   [
+    "TXT",
+    "EBIT/EV 12,3% (miejsce 17), zwrot z kapitału ponad 200% (miejsce 2)"
+   ],
+   [
+    "WAS",
+    "EBIT/EV 14,3% (miejsce 11), zwrot z kapitału 61% (miejsce 9)"
+   ],
+   [
+    "PXM",
+    "EBIT/EV 13,1% (miejsce 14), zwrot z kapitału 67% (miejsce 8)"
+   ],
+   [
+    "PLW",
+    "EBIT/EV 10,8% (miejsce 23), zwrot z kapitału 91% (miejsce 5)"
+   ],
+   [
+    "NWG",
+    "EBIT/EV 13,8% (miejsce 12), zwrot z kapitału 44% (miejsce 16)"
+   ],
+   [
+    "ASB",
+    "EBIT/EV 10,3% (miejsce 27), zwrot z kapitału 102% (miejsce 3)"
+   ],
+   [
+    "KGH",
+    "EBIT/EV 25,9% (miejsce 1), zwrot z kapitału 27% (miejsce 30)"
+   ]
+  ],
+  "prev": "700e16044de7cfd1fe312662e66002bdc29d3e42c83014b9c2e646b782e927b3",
+  "hash": "6601a08f5424f6790b29f3b88227146bde535b56798162a7ef5ccc9ae8c5b152"
+ },
+ {
+  "sid": "minerv",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "WAS",
+    0.1,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "ACT",
+    0.1,
+    65,
+    "2026-11-30"
+   ],
+   [
+    "ALE",
+    0.1,
+    67.8,
+    "2026-11-30"
+   ],
+   [
+    "BFT",
+    0.1,
+    6845,
+    "2026-11-30"
+   ],
+   [
+    "CAR",
+    0.1,
+    1058,
+    "2026-11-30"
+   ],
+   [
+    "OPL",
+    0.1,
+    16.805,
+    "2026-11-30"
+   ],
+   [
+    "LPP",
+    0.1,
+    28120,
+    "2026-11-30"
+   ],
+   [
+    "GPW",
+    0.1,
+    102.2,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.2,
+    85.22,
+    "2026-11-30"
+   ]
+  ],
+  "why": [
+   [
+    "WAS",
+    "etap 2, siła 12 mies. +519%"
+   ],
+   [
+    "ACT",
+    "etap 2, siła 12 mies. +117%"
+   ],
+   [
+    "ALE",
+    "etap 2, siła 12 mies. +112%"
+   ],
+   [
+    "BFT",
+    "etap 2, siła 12 mies. +101%"
+   ],
+   [
+    "CAR",
+    "etap 2, siła 12 mies. +90%"
+   ],
+   [
+    "OPL",
+    "etap 2, siła 12 mies. +86%"
+   ],
+   [
+    "LPP",
+    "etap 2, siła 12 mies. +69%"
+   ],
+   [
+    "GPW",
+    "etap 2, siła 12 mies. +67%"
+   ]
+  ],
+  "prev": "d1156faed8af9e789bc827615aece68a1b2c55a44c3192a5ff7d6b54891b9cd9",
+  "hash": "09b0ff31854b89999a83b4f30d74517d2f04d7b8ba2c0cbddebb7d27898fe234"
+ },
+ {
+  "sid": "mom",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ASB",
+    0.125,
+    154.7,
+    "2026-11-30"
+   ],
+   [
+    "NTT",
+    0.125,
+    24.8,
+    "2026-11-30"
+   ],
+   [
+    "WAS",
+    0.125,
+    10.5,
+    "2026-11-30"
+   ],
+   [
+    "DIG",
+    0.125,
+    291,
+    "2026-11-30"
+   ],
+   [
+    "7FT",
+    0.125,
+    22,
+    "2026-11-30"
+   ],
+   [
+    "XTB",
+    0.125,
+    111.96,
+    "2026-11-30"
+   ],
+   [
+    "ODL",
+    0.125,
+    14.85,
+    "2026-11-30"
+   ],
+   [
+    "CLD",
+    0.125,
+    115.5,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ASB",
+    "zmiana kursu 12 mies. +475%"
+   ],
+   [
+    "NTT",
+    "zmiana kursu 12 mies. +335%"
+   ],
+   [
+    "WAS",
+    "zmiana kursu 12 mies. +318%"
+   ],
+   [
+    "DIG",
+    "zmiana kursu 12 mies. +141%"
+   ],
+   [
+    "7FT",
+    "zmiana kursu 12 mies. +130%"
+   ],
+   [
+    "XTB",
+    "zmiana kursu 12 mies. +114%"
+   ],
+   [
+    "ODL",
+    "zmiana kursu 12 mies. +114%"
+   ],
+   [
+    "CLD",
+    "zmiana kursu 12 mies. +113%"
+   ]
+  ],
+  "prev": "3b190cf90966fc32042e23c40d52999d9ab6339f01ab961af3c6a35e5bda85ca",
+  "hash": "ef2e418cbe414e04b85dc0b76fdf37cee7d15783b4c9860bd56b1181897609b6"
+ },
+ {
+  "sid": "mozg",
+  "ym": "2026-12",
+  "d": "2026-12-04",
+  "pxd": "2026-12-03",
+  "gen": "2026-12-04T06:52:38+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "MUR",
+    0.125,
+    36.05,
+    "2026-12-03"
+   ],
+   [
+    "1AT",
+    0.125,
+    61.8,
+    "2026-12-03"
+   ],
+   [
+    "VOT",
+    0.125,
+    40.95,
+    "2026-12-03"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.625,
+    86.41,
+    "2026-12-03"
+   ]
+  ],
+  "why": [
+   [
+    "MUR",
+    "strefa 3, rabat +42% do wartości · raport 2026/Q3 (25.11.26): zysk +121% r/r, reakcja +5% — podobne raporty: +3,7% ponad przeciętną w 3 mies. (33 przypadków)"
+   ],
+   [
+    "1AT",
+    "strefa 2, rabat +35% do wartości · raport 2026/Q3 (26.11.26): zysk +102% r/r, reakcja +5% — podobne raporty: +3,7% ponad przeciętną w 3 mies. (33 przypadków)"
+   ],
+   [
+    "VOT",
+    "strefa 3, rabat +42% do wartości · raport 2026/Q3 (24.11.26): zysk −5% r/r, reakcja +8% — podobne raporty: +1,6% ponad przeciętną w 3 mies. (8 przypadków)"
+   ]
+  ],
+  "prev": "START",
+  "hash": "12e4810cc29a3ba3f9b7852a2e79bad2719139383c7bd4f5f4347d59bdf79e8b"
+ },
+ {
+  "sid": "nostrend",
+  "ym": "2026-12",
+  "d": "2026-12-04",
+  "pxd": "2026-12-03",
+  "gen": "2026-12-04T06:52:38+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KGN",
+    0.125,
+    107.8,
+    "2026-12-03"
+   ],
+   [
+    "VOT",
+    0.125,
+    40.95,
+    "2026-12-03"
+   ],
+   [
+    "1AT",
+    0.125,
+    61.8,
+    "2026-12-03"
+   ],
+   [
+    "GPP",
+    0.125,
+    56,
+    "2026-12-03"
+   ],
+   [
+    "TXT",
+    0.125,
+    41.64,
+    "2026-12-03"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.375,
+    86.41,
+    "2026-12-03"
+   ]
+  ],
+  "why": [
+   [
+    "KGN",
+    "strefa 3, cena −50% wobec wartości, kurs nad średnią 50 sesji i miesiąc na plusie, zwrot +15%/rok"
+   ],
+   [
+    "VOT",
+    "strefa 3, cena −42% wobec wartości, kurs nad średnią 50 sesji i miesiąc na plusie, zwrot +39%/rok"
+   ],
+   [
+    "1AT",
+    "strefa 2, cena −35% wobec wartości, kurs nad średnią 50 sesji i miesiąc na plusie, zwrot +15%/rok"
+   ],
+   [
+    "GPP",
+    "strefa 1, cena −25% wobec wartości, kurs nad średnią 50 sesji i miesiąc na plusie, zwrot +16%/rok"
+   ],
+   [
+    "TXT",
+    "strefa 1, cena −24% wobec wartości, kurs nad średnią 50 sesji i miesiąc na plusie, zwrot +31%/rok"
+   ]
+  ],
+  "prev": "START",
+  "hash": "fb872998285b794a45a47984be10902ffc105aba532b9b55662b411bb4eab568"
+ },
+ {
+  "sid": "perm",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ETFBW20TR",
+    0.25,
+    85.22,
+    "2026-11-30"
+   ],
+   [
+    "ETFBTBSP",
+    0.25,
+    229.7,
+    "2026-11-30"
+   ],
+   [
+    "ETCGLDRMAU",
+    0.25,
+    147.8,
+    "2026-11-30"
+   ],
+   [
+    "ETFBCASH",
+    0.25,
+    147.94,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ETFBW20TR",
+    "stała waga 25%"
+   ],
+   [
+    "ETFBTBSP",
+    "stała waga 25%"
+   ],
+   [
+    "ETCGLDRMAU",
+    "stała waga 25%"
+   ],
+   [
+    "ETFBCASH",
+    "stała waga 25%"
+   ]
+  ],
+  "prev": "9aef766009c020b1fb1a247ccfaf0f33ce67363a84adbcebcf2a4c943d6fd635",
+  "hash": "2cc952acf3acf56e42668bfdd96936adf4c802fa78aa846bb199b605c3b74ddc"
+ },
+ {
+  "sid": "raport",
+  "ym": "2026-12",
+  "d": "2026-12-04",
+  "pxd": "2026-12-03",
+  "gen": "2026-12-04T06:52:38+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "MRC",
+    0.125,
+    55.6,
+    "2026-12-03"
+   ],
+   [
+    "MUR",
+    0.125,
+    36.05,
+    "2026-12-03"
+   ],
+   [
+    "1AT",
+    0.125,
+    61.8,
+    "2026-12-03"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.625,
+    86.41,
+    "2026-12-03"
+   ]
+  ],
+  "why": [
+   [
+    "MRC",
+    "raport 2026/Q3 z 30.11.26: zysk netto +510% r/r, kurs od publikacji −6%, oczekiwany zwrot +8%/rok"
+   ],
+   [
+    "MUR",
+    "raport 2026/Q3 z 25.11.26: zysk netto +121% r/r, kurs od publikacji −1%, oczekiwany zwrot +23%/rok"
+   ],
+   [
+    "1AT",
+    "raport 2026/Q3 z 26.11.26: zysk netto +102% r/r, kurs od publikacji +1%, oczekiwany zwrot +15%/rok"
+   ]
+  ],
+  "prev": "START",
+  "hash": "c64f5d69a0b6c79dc71f070e43ddafbe4d0dbcba6ab3c37151bd0e783983069a"
+ },
+ {
+  "sid": "shy",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "STX",
+    0.125,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "ACT",
+    0.125,
+    65,
+    "2026-11-30"
+   ],
+   [
+    "PAS",
+    0.125,
+    152.2,
+    "2026-11-30"
+   ],
+   [
+    "CRJ",
+    0.125,
+    353,
+    "2026-11-30"
+   ],
+   [
+    "TEN",
+    0.125,
+    85.5,
+    "2026-11-30"
+   ],
+   [
+    "BHW",
+    0.125,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "TXT",
+    0.125,
+    42.3,
+    "2026-11-30"
+   ],
+   [
+    "VOT",
+    0.125,
+    39.95,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "STX",
+    "dywidenda 70,0% + skup 0,0%"
+   ],
+   [
+    "ACT",
+    "dywidenda 0,0% + skup 17,3%"
+   ],
+   [
+    "PAS",
+    "dywidenda 1,6% + skup 10,7%"
+   ],
+   [
+    "CRJ",
+    "dywidenda 11,8% + skup 0,0%"
+   ],
+   [
+    "TEN",
+    "dywidenda 11,7% + skup 0,0%"
+   ],
+   [
+    "BHW",
+    "dywidenda 10,8% + skup 0,0%"
+   ],
+   [
+    "TXT",
+    "dywidenda 10,1% + skup 0,0%"
+   ],
+   [
+    "VOT",
+    "dywidenda 10,0% + skup 0,0%"
+   ]
+  ],
+  "prev": "96c96c160095ac364b4527f4236a6180db5618d4a114e36c583c025f845fbcb6",
+  "hash": "af582203e88467ce13415a7f7b4658f1cff33015102ea514bc472fc0e3e8b89b"
+ },
+ {
+  "sid": "szczyt",
+  "ym": "2026-12",
+  "d": "2026-12-22",
+  "pxd": "2026-12-21",
+  "gen": "2026-12-22T07:02:01+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ALE",
+    0.125,
+    73.4,
+    "2026-12-21"
+   ],
+   [
+    "CDR",
+    0.125,
+    311.5,
+    "2026-12-21"
+   ],
+   [
+    "ACP",
+    0.125,
+    257,
+    "2026-12-21"
+   ],
+   [
+    "MBR",
+    0.125,
+    479,
+    "2026-12-21"
+   ],
+   [
+    "GPP",
+    0.125,
+    60.4,
+    "2026-12-21"
+   ],
+   [
+    "1AT",
+    0.125,
+    65.3,
+    "2026-12-21"
+   ],
+   [
+    "ZEP",
+    0.125,
+    24.9,
+    "2026-12-21"
+   ]
+  ],
+  "etf": [
+   [
+    "ETFBW20TR",
+    0.125,
+    84.58,
+    "2026-12-21"
+   ]
+  ],
+  "why": [
+   [
+    "ALE",
+    "na rocznym maksimum, obrót 327,6 mln zł dziennie · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +15%"
+   ],
+   [
+    "CDR",
+    "na rocznym maksimum, obrót 80,8 mln zł dziennie"
+   ],
+   [
+    "ACP",
+    "na rocznym maksimum, obrót 37,8 mln zł dziennie · raport 2026/Q3 z 26.11.26: zysk netto +32% r/r, kurs od publikacji +16%"
+   ],
+   [
+    "MBR",
+    "na rocznym maksimum, obrót 2,2 mln zł dziennie"
+   ],
+   [
+    "GPP",
+    "na rocznym maksimum, obrót 1,2 mln zł dziennie"
+   ],
+   [
+    "1AT",
+    "na rocznym maksimum, obrót 898 tys. zł dziennie · raport 2026/Q3 z 26.11.26: zysk netto +102% r/r, kurs od publikacji +7%"
+   ],
+   [
+    "ZEP",
+    "na rocznym maksimum, obrót 992 tys. zł dziennie"
+   ]
+  ],
+  "prev": "START",
+  "hash": "af0b0267debc9a169d4784336f5780b4d0c8efd9ccadce9df9adf82ef5dd7710"
+ },
+ {
+  "sid": "t_ai",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CTSH",
+    0.125,
+    260.08,
+    "2026-11-30"
+   ],
+   [
+    "HPQ",
+    0.125,
+    125.71,
+    "2026-11-30"
+   ],
+   [
+    "ADBE",
+    0.125,
+    929.59,
+    "2026-11-30"
+   ],
+   [
+    "LDOS",
+    0.125,
+    536.45,
+    "2026-11-30"
+   ],
+   [
+    "NVDA",
+    0.125,
+    625.04,
+    "2026-11-30"
+   ],
+   [
+    "IBM",
+    0.125,
+    1005.78,
+    "2026-11-30"
+   ],
+   [
+    "ASML",
+    0.125,
+    5456.35,
+    "2026-11-30"
+   ],
+   [
+    "INTU",
+    0.125,
+    1109.38,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CTSH",
+    "wynik 80, zwrot +8%/rok, MoS +19% · USA"
+   ],
+   [
+    "HPQ",
+    "wynik 74, zwrot +10%/rok, MoS +18% · USA"
+   ],
+   [
+    "ADBE",
+    "wynik 72, zwrot +2%/rok, MoS +18% · USA"
+   ],
+   [
+    "LDOS",
+    "wynik 67, zwrot +5%/rok, strefa 1 · USA"
+   ],
+   [
+    "NVDA",
+    "wynik 65, zwrot −2%/rok, MoS +3% · USA"
+   ],
+   [
+    "IBM",
+    "wynik 64, zwrot −7%/rok, MoS −4% · USA"
+   ],
+   [
+    "ASML",
+    "wynik 63, zwrot −8%/rok, MoS −16% · Holandia"
+   ],
+   [
+    "INTU",
+    "wynik 62, zwrot −2%/rok, MoS +6% · USA"
+   ]
+  ],
+  "prev": "76776734579f817b0f505d87ea6233cc3267553f923f1a07c4a24ef0cb78e194",
+  "hash": "f2c1ec6c6b7490bd3e7a599a0fa4abc3d84754058aa5ea2dabcd3e8d442ff761"
+ },
+ {
+  "sid": "t_bank",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "BHW",
+    0.125,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "USB",
+    0.125,
+    240.68,
+    "2026-11-30"
+   ],
+   [
+    "BAC",
+    0.125,
+    199.36,
+    "2026-11-30"
+   ],
+   [
+    "COF",
+    0.125,
+    754.44,
+    "2026-11-30"
+   ],
+   [
+    "WFC",
+    0.125,
+    333.85,
+    "2026-11-30"
+   ],
+   [
+    "PNC",
+    0.125,
+    903.42,
+    "2026-11-30"
+   ],
+   [
+    "UCG",
+    0.125,
+    341.8,
+    "2026-11-30"
+   ],
+   [
+    "PEO",
+    0.125,
+    249,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "BHW",
+    "wynik 78, zwrot +18%/rok, strefa 1, dywidenda 10,8% · Polska"
+   ],
+   [
+    "USB",
+    "wynik 70, zwrot +1%/rok, MoS −0%, dywidenda 3,6% · USA"
+   ],
+   [
+    "BAC",
+    "wynik 68, zwrot −1%/rok, MoS −2%, dywidenda 2,4% · USA"
+   ],
+   [
+    "COF",
+    "wynik 68, zwrot +2%/rok, MoS +8%, dywidenda 1,7% · USA"
+   ],
+   [
+    "WFC",
+    "wynik 66, zwrot −2%/rok, MoS +0%, dywidenda 2,3% · USA"
+   ],
+   [
+    "PNC",
+    "wynik 66, zwrot −1%/rok, MoS −4%, dywidenda 3,2% · USA"
+   ],
+   [
+    "UCG",
+    "wynik 66, zwrot −2%/rok, MoS −2%, dywidenda 3,9% · Włochy"
+   ],
+   [
+    "PEO",
+    "wynik 64, zwrot +2%/rok, MoS −3%, dywidenda 7,9% · Polska"
+   ]
+  ],
+  "prev": "40b3244c7069f1fd7048a4462df7bee8cfdd8cf11389fa39a2a5523b9ac2c4e7",
+  "hash": "f2fff386961ef519d808a2655dcf92d5ba24a9362d67359a9108f74a48697c91"
+ },
+ {
+  "sid": "t_def",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "LMT",
+    0.1667,
+    2504.74,
+    "2026-11-30"
+   ],
+   [
+    "NOC",
+    0.1667,
+    2291.55,
+    "2026-11-30"
+   ],
+   [
+    "LDOS",
+    0.1667,
+    536.45,
+    "2026-11-30"
+   ],
+   [
+    "GD",
+    0.1667,
+    1489.23,
+    "2026-11-30"
+   ],
+   [
+    "GE",
+    0.1667,
+    1361.42,
+    "2026-11-30"
+   ],
+   [
+    "LHX",
+    0.1667,
+    1097.07,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "LMT",
+    "wynik 77, zwrot −3%/rok, MoS −2% · USA"
+   ],
+   [
+    "NOC",
+    "wynik 68, zwrot −4%/rok, MoS +3% · USA"
+   ],
+   [
+    "LDOS",
+    "wynik 67, zwrot +5%/rok, strefa 1 · USA"
+   ],
+   [
+    "GD",
+    "wynik 67, zwrot −9%/rok, MoS −10% · USA"
+   ],
+   [
+    "GE",
+    "wynik 56, zwrot −10%/rok, MoS −5% · USA"
+   ],
+   [
+    "LHX",
+    "wynik 53, zwrot −15%/rok, MoS −22% · USA"
+   ]
+  ],
+  "prev": "32efe3ab46449fe6c1eeb148f4bbe2d2105895e86560c93d66c873722432b43c",
+  "hash": "30f02509d17c42b1e1b388757b353da85a345270bd6c4252d4d45efbbd3293d0"
+ },
+ {
+  "sid": "t_div",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ABS",
+    0.1,
+    83.6,
+    "2026-11-30"
+   ],
+   [
+    "GPP",
+    0.1,
+    52.9,
+    "2026-11-30"
+   ],
+   [
+    "FRO",
+    0.1,
+    28.2,
+    "2026-11-30"
+   ],
+   [
+    "STX",
+    0.1,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "BBY",
+    0.1,
+    421.45,
+    "2026-11-30"
+   ],
+   [
+    "BHW",
+    0.1,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.1,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "DVL",
+    0.1,
+    8.38,
+    "2026-11-30"
+   ],
+   [
+    "EIX",
+    0.1,
+    257.62,
+    "2026-11-30"
+   ],
+   [
+    "1AT",
+    0.1,
+    62.6,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ABS",
+    "wynik 84, zwrot +5%/rok, MoS +16%, dywidenda 4,5% · Polska"
+   ],
+   [
+    "GPP",
+    "wynik 82, zwrot +20%/rok, strefa 1, dywidenda 5,7% · Polska"
+   ],
+   [
+    "FRO",
+    "wynik 81, zwrot +9%/rok, MoS +15%, dywidenda 8,4% · Polska"
+   ],
+   [
+    "STX",
+    "wynik 81, zwrot +134%/rok, strefa 3, dywidenda 70,0% · Polska"
+   ],
+   [
+    "BBY",
+    "wynik 80, zwrot +8%/rok, MoS +12%, dywidenda 3,7% · USA"
+   ],
+   [
+    "BHW",
+    "wynik 78, zwrot +18%/rok, strefa 1, dywidenda 10,8% · Polska"
+   ],
+   [
+    "MOL",
+    "wynik 76, zwrot +6%/rok, MoS +12%, dywidenda 6,1% · Polska"
+   ],
+   [
+    "DVL",
+    "wynik 75, zwrot +7%/rok, strefa 1, dywidenda 8,7% · Polska"
+   ],
+   [
+    "EIX",
+    "wynik 75, zwrot +20%/rok, strefa 2, dywidenda 5,6% · USA"
+   ],
+   [
+    "1AT",
+    "wynik 74, zwrot +3%/rok, MoS +17%, dywidenda 7,2% · Polska"
+   ]
+  ],
+  "prev": "518c90a20025eaa8101eab7111982ae4c53b60caf55ec5aa64559fc032354124",
+  "hash": "0d592a147a1343f7c6f66da00587eacc2de71f229d273580605e39db0e8ac4eb"
+ },
+ {
+  "sid": "t_energy",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KGN",
+    0.125,
+    103,
+    "2026-11-30"
+   ],
+   [
+    "EOG",
+    0.125,
+    621.59,
+    "2026-11-30"
+   ],
+   [
+    "CVX",
+    0.125,
+    869.9,
+    "2026-11-30"
+   ],
+   [
+    "DVN",
+    0.125,
+    180.2,
+    "2026-11-30"
+   ],
+   [
+    "MOL",
+    0.125,
+    53.7,
+    "2026-11-30"
+   ],
+   [
+    "COP",
+    0.125,
+    568.21,
+    "2026-11-30"
+   ],
+   [
+    "AES",
+    0.125,
+    61.67,
+    "2026-11-30"
+   ],
+   [
+    "EIX",
+    0.125,
+    257.62,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "KGN",
+    "wynik 86, zwrot +21%/rok, strefa 3 · Polska"
+   ],
+   [
+    "EOG",
+    "wynik 82, zwrot +6%/rok, MoS +13%, dywidenda 2,7% · USA"
+   ],
+   [
+    "CVX",
+    "wynik 79, zwrot +1%/rok, MoS +4%, dywidenda 3,3% · USA"
+   ],
+   [
+    "DVN",
+    "wynik 77, zwrot +11%/rok, strefa 1, dywidenda 2,6% · USA"
+   ],
+   [
+    "MOL",
+    "wynik 76, zwrot +6%/rok, MoS +12%, dywidenda 6,1% · Polska"
+   ],
+   [
+    "COP",
+    "wynik 76, zwrot −1%/rok, MoS +2%, dywidenda 2,4% · USA"
+   ],
+   [
+    "AES",
+    "wynik 75, zwrot +19%/rok, strefa 2, dywidenda 4,7% · USA"
+   ],
+   [
+    "EIX",
+    "wynik 75, zwrot +20%/rok, strefa 2, dywidenda 5,6% · USA"
+   ]
+  ],
+  "prev": "26631d23d70b61d908bbf76ae4548deef2b23216fc3108efef8d4a26dccee945",
+  "hash": "c0c1bcbe60ffc912cf808d7fe1abdcdbed61d93b1b3c0c1ccce7b94616a0de40"
+ },
+ {
+  "sid": "t_health",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ZTS",
+    0.125,
+    333.73,
+    "2026-11-30"
+   ],
+   [
+    "BMY",
+    0.125,
+    254.95,
+    "2026-11-30"
+   ],
+   [
+    "REGN",
+    0.125,
+    3978.54,
+    "2026-11-30"
+   ],
+   [
+    "DVA",
+    0.125,
+    677.84,
+    "2026-11-30"
+   ],
+   [
+    "SNT",
+    0.125,
+    320,
+    "2026-11-30"
+   ],
+   [
+    "NVO",
+    0.125,
+    166.62,
+    "2026-11-30"
+   ],
+   [
+    "UHS",
+    0.125,
+    764.74,
+    "2026-11-30"
+   ],
+   [
+    "HCA",
+    0.125,
+    2013.01,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ZTS",
+    "wynik 74, zwrot +11%/rok, strefa 1 · USA"
+   ],
+   [
+    "BMY",
+    "wynik 73, zwrot +7%/rok, strefa 1 · USA"
+   ],
+   [
+    "REGN",
+    "wynik 70, zwrot −2%/rok, MoS +7% · USA"
+   ],
+   [
+    "DVA",
+    "wynik 70, zwrot −1%/rok, MoS +15% · USA"
+   ],
+   [
+    "SNT",
+    "wynik 69, zwrot −8%/rok, MoS −0% · Polska"
+   ],
+   [
+    "NVO",
+    "wynik 69, zwrot +3%/rok, strefa 1 · Dania"
+   ],
+   [
+    "UHS",
+    "wynik 66, zwrot +2%/rok, MoS +19% · USA"
+   ],
+   [
+    "HCA",
+    "wynik 63, zwrot −4%/rok, MoS +2% · USA"
+   ]
+  ],
+  "prev": "627b7e6e224199ed3b968ba5255f5ad2cc482bee07676aca1eb5492196bfe2a5",
+  "hash": "81f4d51c26313890556f125413705540036219440fe29f6a7a6b4216025b1e2f"
+ },
+ {
+  "sid": "wartosc",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "KGN",
+    0.125,
+    103,
+    "2026-11-30"
+   ],
+   [
+    "GPP",
+    0.125,
+    52.9,
+    "2026-11-30"
+   ],
+   [
+    "STX",
+    0.125,
+    2.1,
+    "2026-11-30"
+   ],
+   [
+    "BHW",
+    0.125,
+    122.8,
+    "2026-11-30"
+   ],
+   [
+    "DVL",
+    0.125,
+    8.38,
+    "2026-11-30"
+   ],
+   [
+    "QRS",
+    0.125,
+    12.02,
+    "2026-11-30"
+   ],
+   [
+    "KRU",
+    0.125,
+    317.6,
+    "2026-11-30"
+   ],
+   [
+    "TXT",
+    0.125,
+    42.3,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "KGN",
+    "wynik 86, zwrot +21%/rok, strefa 3"
+   ],
+   [
+    "GPP",
+    "wynik 82, zwrot +20%/rok, strefa 1"
+   ],
+   [
+    "STX",
+    "wynik 81, zwrot +134%/rok, strefa 3"
+   ],
+   [
+    "BHW",
+    "wynik 78, zwrot +18%/rok, strefa 1"
+   ],
+   [
+    "DVL",
+    "wynik 75, zwrot +7%/rok, strefa 1"
+   ],
+   [
+    "QRS",
+    "wynik 72, zwrot +10%/rok, strefa 1"
+   ],
+   [
+    "KRU",
+    "wynik 72, zwrot +21%/rok, strefa 1"
+   ],
+   [
+    "TXT",
+    "wynik 71, zwrot +30%/rok, strefa 1"
+   ]
+  ],
+  "prev": "0d4754403b0df70edf4360d4f27e5435439e93739db4eb153a90acf75299ba5a",
+  "hash": "240ddfee8515dcb594a42f9269503fef0c7ee6662411c443a7305d9913e5e922"
+ },
+ {
+  "sid": "wrot",
+  "ym": "2026-12",
+  "d": "2026-12-01",
+  "pxd": "2026-11-30",
+  "gen": "2026-12-01T07:03:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "ETFBW20TR",
+    0.3333,
+    85.22,
+    "2026-11-30"
+   ],
+   [
+    "ETFBM40TR",
+    0.3333,
+    173.5,
+    "2026-11-30"
+   ],
+   [
+    "ETFNATO",
+    0.3333,
+    82.39,
+    "2026-11-30"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "ETFBW20TR",
+    "Polska — duże spółki (WIG20TR): siła 12–1 mies. +48,7% · kup: ETF Beta WIG20TR na GPW (w zł)"
+   ],
+   [
+    "ETFBM40TR",
+    "Polska — średnie spółki (mWIG40TR): siła 12–1 mies. +42,3% · kup: ETF Beta mWIG40TR na GPW (w zł)"
+   ],
+   [
+    "ETFNATO",
+    "Branża: obronność (zbrojeniówka NATO): siła 12–1 mies. +29,2% · kup: ETF HANetf NATO na GPW (ETFNATO, w zł)"
+   ]
+  ],
+  "prev": "3b0bd20755f006c4aee2da5c1d39df5d5f39e210d88cf71125931c75bdc4c3c1",
+  "hash": "af0a9a88875ffd454b892d6cb7b0d203b77a0d72b693a9f1ce33852b8bbff1e2"
+ }
+]
