@@ -1,11 +1,10 @@
 {
- "ver": "9.14.0",
+ "ver": "9.15.0",
  "date": "2026-12-23",
  "notes": [
-  "Prawda o wynikach: test na wszystkich spółkach GPW, także tych, które zniknęły z giełdy",
-  "Ceny limitów dopasowane do płynności spółki",
-  "Dywidendy wykryte w danych GPW do zatwierdzenia",
-  "PIT-38 po oficjalnych kursach NBP",
-  "Dziennik decyzji"
+  "Testy strategii z realnymi kosztami zależnymi od płynności",
+  "Skąd wziął się wynik: plan, strategia, Twoje decyzje",
+  "Powiadomienie o zleceniach na otwarcie sesji",
+  "Pełny test GPW także dla lat 2020–2026"
  ]
 }
