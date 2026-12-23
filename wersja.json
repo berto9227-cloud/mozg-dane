@@ -1,9 +1,10 @@
 {
- "ver": "9.10.0",
+ "ver": "9.11.0",
  "date": "2026-12-23",
  "notes": [
-  "Nowa strategia: Szczyt i siła",
-  "Nowa strategia: Szczyt i siła z buforem",
-  "Karty testów obu strategii z wynikiem realnym"
+  "Testy strategii: wynik po podatku na koncie zwykłym i przedział niepewności",
+  "Strażnik strategii: ostrzeżenie, gdy przewaga nad rynkiem znika",
+  "Propozycja rdzeń + satelita („Szczyt i siła”, najlepiej na IKE)",
+  "21 nowych płynnych spółek z GPW"
  ]
 }
