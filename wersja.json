@@ -1,10 +1,10 @@
 {
- "ver": "9.12.0",
+ "ver": "9.13.0",
  "date": "2026-12-23",
  "notes": [
-  "Nowy portfel modelowy: Duet 2.0",
-  "Wynik portfeli na Twoim koncie: z dywidendami, prowizją i podatkiem",
-  "Podatek przy comiesięcznej zmianie składu i ostrzeżenie o małym obrocie",
-  "Strażnik także dla strategii fundamentalnych"
+  "Nowy, nowocześniejszy wygląd",
+  "Pomocnik do PIT-38 za 2026 r.",
+  "Koszt realizacji Twoich zleceń",
+  "Kontrola kursów i dywidend z oficjalnych danych GPW"
  ]
 }
