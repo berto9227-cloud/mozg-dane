@@ -1,10 +1,10 @@
 {
- "ver": "9.11.0",
+ "ver": "9.12.0",
  "date": "2026-12-23",
  "notes": [
-  "Testy strategii: wynik po podatku na koncie zwykłym i przedział niepewności",
-  "Strażnik strategii: ostrzeżenie, gdy przewaga nad rynkiem znika",
-  "Propozycja rdzeń + satelita („Szczyt i siła”, najlepiej na IKE)",
-  "21 nowych płynnych spółek z GPW"
+  "Nowy portfel modelowy: Duet 2.0",
+  "Wynik portfeli na Twoim koncie: z dywidendami, prowizją i podatkiem",
+  "Podatek przy comiesięcznej zmianie składu i ostrzeżenie o małym obrocie",
+  "Strażnik także dla strategii fundamentalnych"
  ]
 }
