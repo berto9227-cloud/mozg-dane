@@ -1,5 +1,9 @@
 {
- "ver": "9.9.0",
- "date": "2026-12-22",
- "notes": ["Filtr ryzyka bankructwa", "Sprzedaż strat przed końcem roku (podatek)", "Zaszyfrowana kopia danych", "Realne wyniki testów po bankrutach", "Widżet na ekran telefonu"]
+ "ver": "9.10.0",
+ "date": "2026-12-23",
+ "notes": [
+  "Nowa strategia: Szczyt i siła",
+  "Nowa strategia: Szczyt i siła z buforem",
+  "Karty testów obu strategii z wynikiem realnym"
+ ]
 }
