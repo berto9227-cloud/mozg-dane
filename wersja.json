@@ -1,10 +1,12 @@
 {
- "ver": "9.22.0",
+ "ver": "9.23.0",
  "date": "2026-12-24",
  "notes": [
-  "Eksperyment: wynik po podatku, koszty i wykres",
-  "Przypomnienie o zleceniach strategii",
-  "Kopia zapasowa jednym kliknięciem",
-  "Start roku: limit IKE, PIT-38, cele"
+  "Cele w dzisiejszych pieniądzach",
+  "Porównanie z obligacjami EDO",
+  "Test odporności",
+  "48 godzin do namysłu",
+  "Podsumowanie tygodnia",
+  "Lepszy widżet"
  ]
 }
