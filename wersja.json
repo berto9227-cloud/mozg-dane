@@ -1,12 +1,11 @@
 {
- "ver": "9.24.0",
+ "ver": "9.25.0",
  "date": "2026-12-24",
  "notes": [
-  "Tryb prosty Pulpitu",
-  "Obligacje skarbowe w portfelu",
-  "Emerytura: ZUS + IKE",
-  "Uzgodnienie z plikiem XTB",
-  "Różnica cen w eksperymencie",
-  "Szybszy Pulpit"
+  "Kontrola ustawień",
+  "Podział wpłaty między cele",
+  "Wykresy przyszłości celów",
+  "Pewność wniosku eksperymentu",
+  "Naprawa: dodawanie obligacji w zakładce Obligacje"
  ]
 }
