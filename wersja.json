@@ -1,10 +1,10 @@
 {
- "ver": "9.21.0",
- "date": "2026-12-23",
+ "ver": "9.22.0",
+ "date": "2026-12-24",
  "notes": [
-  "Twój plan rok po roku obok Szczytu i siły",
-  "Suma wpłat na cele wobec planu",
-  "Wnioski eksperymentu po 6 i 12 miesiącach",
-  "Cele i eksperyment w podsumowaniu roku"
+  "Eksperyment: wynik po podatku, koszty i wykres",
+  "Przypomnienie o zleceniach strategii",
+  "Kopia zapasowa jednym kliknięciem",
+  "Start roku: limit IKE, PIT-38, cele"
  ]
 }
