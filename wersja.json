@@ -1,7 +1,9 @@
 {
- "ver": "9.25.1",
+ "ver": "9.26.0",
  "date": "2026-12-24",
  "notes": [
-  "Poprawka przypomnienia o zleceniach strategii"
+  "Dwie nowe strategie: Spokojna siła i Spokojna siła z hamulcem (pełna analiza archiwum GPW)",
+  "Kreator kont IKE i IKZE, lista startowa, co na którym koncie trzymać",
+  "Import z XTB rozpoznaje rachunek; zakładka Pomoc"
  ]
 }
