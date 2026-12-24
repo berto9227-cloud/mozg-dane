@@ -2,6 +2,7 @@
  "ver": "9.26.1",
  "date": "2026-12-24",
  "notes": [
+  "Eksperyment 200/100/100: nowa strategia „Szczyt i siła + Spokojna siła (pół na pół)”, ustawiona domyślnie",
   "Dwie nowe strategie: Spokojna siła i Spokojna siła z hamulcem (pełna analiza archiwum GPW)",
   "Kreator kont IKE i IKZE, lista startowa, co na którym koncie trzymać",
   "Import z XTB rozpoznaje rachunek; zakładka Pomoc"
