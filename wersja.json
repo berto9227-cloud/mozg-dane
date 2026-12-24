@@ -1,7 +1,8 @@
 {
- "ver": "9.26.1",
+ "ver": "9.27.0",
  "date": "2026-12-24",
  "notes": [
+  "Nowa strategia „Pełna siła 6+6”: cała wpłata w 6 spółek Szczytu i siły + 6 spółek Spokojnej siły, przycisk startu na Pulpicie",
   "Eksperyment 200/100/100: nowa strategia „Szczyt i siła + Spokojna siła (pół na pół)”, ustawiona domyślnie",
   "Dwie nowe strategie: Spokojna siła i Spokojna siła z hamulcem (pełna analiza archiwum GPW)",
   "Kreator kont IKE i IKZE, lista startowa, co na którym koncie trzymać",
