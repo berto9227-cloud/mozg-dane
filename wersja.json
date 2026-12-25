@@ -1,7 +1,8 @@
 {
- "ver": "9.27.0",
- "date": "2026-12-24",
+ "ver": "9.28.0",
+ "date": "2026-12-25",
  "notes": [
+  "Test na sucho „Odbicie po zjeździe”: od 28.12 wirtualne transakcje bez pieniędzy, wynik w Portfelach modelowych",
   "Nowa strategia „Pełna siła 6+6”: cała wpłata w 6 spółek Szczytu i siły + 6 spółek Spokojnej siły, przycisk startu na Pulpicie",
   "Eksperyment 200/100/100: nowa strategia „Szczyt i siła + Spokojna siła (pół na pół)”, ustawiona domyślnie",
   "Dwie nowe strategie: Spokojna siła i Spokojna siła z hamulcem (pełna analiza archiwum GPW)",
