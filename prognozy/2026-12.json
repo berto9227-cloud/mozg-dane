@@ -482,6 +482,191 @@
   "hash": "7d2de31ec9fccf86a1f952ddbb19d4ec9d74192e6615ac5036989c809f7bf8e0"
  },
  {
+  "sid": "duet2",
+  "ym": "2026-12",
+  "d": "2026-12-23",
+  "pxd": "2026-12-22",
+  "gen": "2026-12-23T06:53:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CAR",
+    0.0625,
+    1126,
+    "2026-12-22"
+   ],
+   [
+    "ALE",
+    0.0625,
+    72.85,
+    "2026-12-22"
+   ],
+   [
+    "CLD",
+    0.0625,
+    135,
+    "2026-12-22"
+   ],
+   [
+    "OPL",
+    0.0625,
+    18.7,
+    "2026-12-22"
+   ],
+   [
+    "BFT",
+    0.0625,
+    6900,
+    "2026-12-22"
+   ],
+   [
+    "ENG",
+    0.0625,
+    27.45,
+    "2026-12-22"
+   ],
+   [
+    "APR",
+    0.0625,
+    31.45,
+    "2026-12-22"
+   ],
+   [
+    "CMP",
+    0.0625,
+    121,
+    "2026-12-22"
+   ],
+   [
+    "KGH",
+    0.0625,
+    236.7,
+    "2026-12-22"
+   ],
+   [
+    "PGE",
+    0.0625,
+    16.205,
+    "2026-12-22"
+   ],
+   [
+    "XTB",
+    0.0625,
+    117.48,
+    "2026-12-22"
+   ],
+   [
+    "ASB",
+    0.0625,
+    154.1,
+    "2026-12-22"
+   ],
+   [
+    "MRB",
+    0.0625,
+    14.15,
+    "2026-12-22"
+   ],
+   [
+    "MCI",
+    0.0625,
+    27.3,
+    "2026-12-22"
+   ],
+   [
+    "UNT",
+    0.0625,
+    166.4,
+    "2026-12-22"
+   ],
+   [
+    "MRC",
+    0.0625,
+    55.9,
+    "2026-12-22"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CAR",
+    "na rocznym maksimum, obrót 6,1 mln zł dziennie · siła 12 mies. +93% · raport 2026/Q3 z 17.11.26: zysk netto +22% r/r, kurs od publikacji +3%"
+   ],
+   [
+    "ALE",
+    "−0,7% od rocznego maksimum, obrót 325,9 mln zł dziennie · siła 12 mies. +122% · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +14%"
+   ],
+   [
+    "CLD",
+    "−0,7% od rocznego maksimum, obrót 759 tys. zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 30.11.26: zysk netto +221% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "OPL",
+    "na rocznym maksimum, obrót 23,6 mln zł dziennie · siła 12 mies. +76% · raport 2026/Q3 z 26.10.26: zysk netto +44% r/r, kurs od publikacji +18%"
+   ],
+   [
+    "BFT",
+    "−2,3% od rocznego maksimum, obrót 52,8 mln zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 19.11.26: zysk netto +34% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "ENG",
+    "na rocznym maksimum, obrót 418 tys. zł dziennie · siła 12 mies. +46% · raport 2026/Q3 z 05.11.26: zysk netto +79% r/r, kurs od publikacji +0%"
+   ],
+   [
+    "APR",
+    "−1,6% od rocznego maksimum, obrót 6,3 mln zł dziennie · siła 12 mies. +79% · raport 2026/Q3 z 19.11.26: zysk netto +77% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "CMP",
+    "−1,6% od rocznego maksimum, obrót 1,6 mln zł dziennie · siła 12 mies. +75% · raport 2026/Q3 z 20.11.26: zysk netto +28% r/r, kurs od publikacji +22%"
+   ],
+   [
+    "KGH",
+    "raport 2026/Q3 z 18.11.26: zysk netto +347% r/r, kurs od publikacji −5%"
+   ],
+   [
+    "PGE",
+    "raport 2026/Q3 z 24.11.26: zysk netto +444% r/r, kurs od publikacji +8%"
+   ],
+   [
+    "XTB",
+    "raport 2026/Q3 z 20.11.26: zysk netto +301% r/r, kurs od publikacji +7%"
+   ],
+   [
+    "ASB",
+    "raport 2026/Q3 z 05.11.26: zysk netto +363% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "MRB",
+    "raport 2026/Q3 z 26.11.26: zysk netto +351% r/r, kurs od publikacji +23%"
+   ],
+   [
+    "MCI",
+    "raport 2026/Q3 z 17.11.26: zysk netto +4282% r/r, kurs od publikacji −2%"
+   ],
+   [
+    "UNT",
+    "raport 2026/Q3 z 18.11.26: zysk netto +948% r/r, kurs od publikacji +13%"
+   ],
+   [
+    "MRC",
+    "raport 2026/Q3 z 30.11.26: zysk netto +510% r/r, kurs od publikacji −6%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "8bb2bad28a018c2891260cc870754c8f061dfc5569c9a34ea0220bc2fd870420"
+ },
+ {
   "sid": "dywid",
   "ym": "2026-12",
   "d": "2026-12-01",
@@ -1958,6 +2143,171 @@
   "hash": "2cc952acf3acf56e42668bfdd96936adf4c802fa78aa846bb199b605c3b74ddc"
  },
  {
+  "sid": "polpol",
+  "ym": "2026-12",
+  "d": "2026-12-23",
+  "pxd": "2026-12-22",
+  "gen": "2026-12-23T06:53:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CAR",
+    0.125,
+    1126,
+    "2026-12-22"
+   ],
+   [
+    "ALE",
+    0.0625,
+    72.85,
+    "2026-12-22"
+   ],
+   [
+    "CLD",
+    0.0625,
+    135,
+    "2026-12-22"
+   ],
+   [
+    "OPL",
+    0.125,
+    18.7,
+    "2026-12-22"
+   ],
+   [
+    "BFT",
+    0.0625,
+    6900,
+    "2026-12-22"
+   ],
+   [
+    "ENG",
+    0.0625,
+    27.45,
+    "2026-12-22"
+   ],
+   [
+    "APR",
+    0.0625,
+    31.45,
+    "2026-12-22"
+   ],
+   [
+    "CMP",
+    0.0625,
+    121,
+    "2026-12-22"
+   ],
+   [
+    "MBR",
+    0.0625,
+    488,
+    "2026-12-22"
+   ],
+   [
+    "PLW",
+    0.0625,
+    264,
+    "2026-12-22"
+   ],
+   [
+    "GPP",
+    0.0625,
+    61,
+    "2026-12-22"
+   ],
+   [
+    "CBF",
+    0.0625,
+    254.4,
+    "2026-12-22"
+   ],
+   [
+    "VRC",
+    0.0625,
+    151,
+    "2026-12-22"
+   ],
+   [
+    "1AT",
+    0.0625,
+    65.3,
+    "2026-12-22"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CAR",
+    "na rocznym maksimum, obrót 6,1 mln zł dziennie · raport 2026/Q3 z 17.11.26: zysk netto +22% r/r, kurs od publikacji +3%"
+   ],
+   [
+    "ALE",
+    "−0,7% od rocznego maksimum, obrót 325,9 mln zł dziennie · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +14%"
+   ],
+   [
+    "CLD",
+    "−0,7% od rocznego maksimum, obrót 759 tys. zł dziennie · raport 2026/Q3 z 30.11.26: zysk netto +221% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "OPL",
+    "na rocznym maksimum, obrót 23,6 mln zł dziennie · raport 2026/Q3 z 26.10.26: zysk netto +44% r/r, kurs od publikacji +18%"
+   ],
+   [
+    "BFT",
+    "−2,3% od rocznego maksimum, obrót 52,8 mln zł dziennie · raport 2026/Q3 z 19.11.26: zysk netto +34% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "ENG",
+    "na rocznym maksimum, obrót 418 tys. zł dziennie · raport 2026/Q3 z 05.11.26: zysk netto +79% r/r, kurs od publikacji +0%"
+   ],
+   [
+    "APR",
+    "−1,6% od rocznego maksimum, obrót 6,3 mln zł dziennie · raport 2026/Q3 z 19.11.26: zysk netto +77% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "CMP",
+    "−1,6% od rocznego maksimum, obrót 1,6 mln zł dziennie · raport 2026/Q3 z 20.11.26: zysk netto +28% r/r, kurs od publikacji +22%"
+   ],
+   [
+    "MBR",
+    "na rocznym maksimum, obrót 2,3 mln zł dziennie"
+   ],
+   [
+    "PLW",
+    "na rocznym maksimum, obrót 686 tys. zł dziennie · raport 2026/Q3 z 27.11.26: zysk netto +163% r/r, kurs od publikacji +8%"
+   ],
+   [
+    "GPP",
+    "na rocznym maksimum, obrót 1,2 mln zł dziennie"
+   ],
+   [
+    "CBF",
+    "na rocznym maksimum, obrót 6,2 mln zł dziennie · raport 2026/Q3 z 16.11.26: zysk netto +85% r/r, kurs od publikacji +28%"
+   ],
+   [
+    "VRC",
+    "na rocznym maksimum, obrót 2,7 mln zł dziennie · raport 2026/Q3 z 16.11.26: zysk netto +57% r/r, kurs od publikacji +22%"
+   ],
+   [
+    "1AT",
+    "na rocznym maksimum, obrót 902 tys. zł dziennie · raport 2026/Q3 z 26.11.26: zysk netto +102% r/r, kurs od publikacji +7%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "0008cf8146ffdaf14e343925d3881b43462a8e4ace5b8fc9c2ec15edda608603"
+ },
+ {
   "sid": "raport",
   "ym": "2026-12",
   "d": "2026-12-04",
@@ -2123,6 +2473,256 @@
   ],
   "prev": "96c96c160095ac364b4527f4236a6180db5618d4a114e36c583c025f845fbcb6",
   "hash": "af582203e88467ce13415a7f7b4658f1cff33015102ea514bc472fc0e3e8b89b"
+ },
+ {
+  "sid": "sila",
+  "ym": "2026-12",
+  "d": "2026-12-23",
+  "pxd": "2026-12-22",
+  "gen": "2026-12-23T06:53:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CAR",
+    0.125,
+    1126,
+    "2026-12-22"
+   ],
+   [
+    "ALE",
+    0.125,
+    72.85,
+    "2026-12-22"
+   ],
+   [
+    "CLD",
+    0.125,
+    135,
+    "2026-12-22"
+   ],
+   [
+    "OPL",
+    0.125,
+    18.7,
+    "2026-12-22"
+   ],
+   [
+    "BFT",
+    0.125,
+    6900,
+    "2026-12-22"
+   ],
+   [
+    "ENG",
+    0.125,
+    27.45,
+    "2026-12-22"
+   ],
+   [
+    "APR",
+    0.125,
+    31.45,
+    "2026-12-22"
+   ],
+   [
+    "CMP",
+    0.125,
+    121,
+    "2026-12-22"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CAR",
+    "na rocznym maksimum, obrót 6,1 mln zł dziennie · siła 12 mies. +93% · raport 2026/Q3 z 17.11.26: zysk netto +22% r/r, kurs od publikacji +3%"
+   ],
+   [
+    "ALE",
+    "−0,7% od rocznego maksimum, obrót 325,9 mln zł dziennie · siła 12 mies. +122% · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +14%"
+   ],
+   [
+    "CLD",
+    "−0,7% od rocznego maksimum, obrót 759 tys. zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 30.11.26: zysk netto +221% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "OPL",
+    "na rocznym maksimum, obrót 23,6 mln zł dziennie · siła 12 mies. +76% · raport 2026/Q3 z 26.10.26: zysk netto +44% r/r, kurs od publikacji +18%"
+   ],
+   [
+    "BFT",
+    "−2,3% od rocznego maksimum, obrót 52,8 mln zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 19.11.26: zysk netto +34% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "ENG",
+    "na rocznym maksimum, obrót 418 tys. zł dziennie · siła 12 mies. +46% · raport 2026/Q3 z 05.11.26: zysk netto +79% r/r, kurs od publikacji +0%"
+   ],
+   [
+    "APR",
+    "−1,6% od rocznego maksimum, obrót 6,3 mln zł dziennie · siła 12 mies. +79% · raport 2026/Q3 z 19.11.26: zysk netto +77% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "CMP",
+    "−1,6% od rocznego maksimum, obrót 1,6 mln zł dziennie · siła 12 mies. +75% · raport 2026/Q3 z 20.11.26: zysk netto +28% r/r, kurs od publikacji +22%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "f9e50b74b142d9e970f77d4a45ed09d6038f56700fee63bb1c1c897e0a8832ac"
+ },
+ {
+  "sid": "silaB",
+  "ym": "2026-12",
+  "d": "2026-12-23",
+  "pxd": "2026-12-22",
+  "gen": "2026-12-23T06:53:17+00:00",
+  "ver": "1",
+  "set": {
+   "cel": 15,
+   "hor": 24,
+   "mos": [
+    20,
+    30,
+    40
+   ],
+   "rf": 5
+  },
+  "picks": [
+   [
+    "CAR",
+    0.0833,
+    1126,
+    "2026-12-22"
+   ],
+   [
+    "ALE",
+    0.0833,
+    72.85,
+    "2026-12-22"
+   ],
+   [
+    "CLD",
+    0.0833,
+    135,
+    "2026-12-22"
+   ],
+   [
+    "OPL",
+    0.0833,
+    18.7,
+    "2026-12-22"
+   ],
+   [
+    "BFT",
+    0.0833,
+    6900,
+    "2026-12-22"
+   ],
+   [
+    "ENG",
+    0.0833,
+    27.45,
+    "2026-12-22"
+   ],
+   [
+    "APR",
+    0.0833,
+    31.45,
+    "2026-12-22"
+   ],
+   [
+    "CMP",
+    0.0833,
+    121,
+    "2026-12-22"
+   ],
+   [
+    "ATD",
+    0.0833,
+    5.68,
+    "2026-12-22"
+   ],
+   [
+    "ZEP",
+    0.0833,
+    25,
+    "2026-12-22"
+   ],
+   [
+    "MOL",
+    0.0833,
+    58,
+    "2026-12-22"
+   ],
+   [
+    "WAS",
+    0.0833,
+    12,
+    "2026-12-22"
+   ]
+  ],
+  "etf": [],
+  "why": [
+   [
+    "CAR",
+    "na rocznym maksimum, obrót 6,1 mln zł dziennie · siła 12 mies. +93% · raport 2026/Q3 z 17.11.26: zysk netto +22% r/r, kurs od publikacji +3%"
+   ],
+   [
+    "ALE",
+    "−0,7% od rocznego maksimum, obrót 325,9 mln zł dziennie · siła 12 mies. +122% · raport 2026/Q3 z 12.11.26: zysk netto +45% r/r, kurs od publikacji +14%"
+   ],
+   [
+    "CLD",
+    "−0,7% od rocznego maksimum, obrót 759 tys. zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 30.11.26: zysk netto +221% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "OPL",
+    "na rocznym maksimum, obrót 23,6 mln zł dziennie · siła 12 mies. +76% · raport 2026/Q3 z 26.10.26: zysk netto +44% r/r, kurs od publikacji +18%"
+   ],
+   [
+    "BFT",
+    "−2,3% od rocznego maksimum, obrót 52,8 mln zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 19.11.26: zysk netto +34% r/r, kurs od publikacji +17%"
+   ],
+   [
+    "ENG",
+    "na rocznym maksimum, obrót 418 tys. zł dziennie · siła 12 mies. +46% · raport 2026/Q3 z 05.11.26: zysk netto +79% r/r, kurs od publikacji +0%"
+   ],
+   [
+    "APR",
+    "−1,6% od rocznego maksimum, obrót 6,3 mln zł dziennie · siła 12 mies. +79% · raport 2026/Q3 z 19.11.26: zysk netto +77% r/r, kurs od publikacji +10%"
+   ],
+   [
+    "CMP",
+    "−1,6% od rocznego maksimum, obrót 1,6 mln zł dziennie · siła 12 mies. +75% · raport 2026/Q3 z 20.11.26: zysk netto +28% r/r, kurs od publikacji +22%"
+   ],
+   [
+    "ATD",
+    "−1,0% od rocznego maksimum, obrót 463 tys. zł dziennie · siła 12 mies. +68%"
+   ],
+   [
+    "ZEP",
+    "na rocznym maksimum, obrót 995 tys. zł dziennie · siła 12 mies. +44%"
+   ],
+   [
+    "MOL",
+    "−7,8% od rocznego maksimum, obrót 260 tys. zł dziennie · siła 12 mies. +92% · raport 2026/Q3 z 06.11.26: zysk netto +191% r/r, kurs od publikacji −1%"
+   ],
+   [
+    "WAS",
+    "−11,1% od rocznego maksimum, obrót 2,1 mln zł dziennie · siła 12 mies. +459% · raport 2026/Q3 z 13.11.26: zysk netto +229% r/r, kurs od publikacji +48%"
+   ]
+  ],
+  "prev": "START",
+  "hash": "c25d8f5f7638777bc2c72478108920a81959403706b0f3dbb578da94ed7e1145"
  },
  {
   "sid": "szczyt",
