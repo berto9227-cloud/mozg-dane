@@ -1,12 +1,12 @@
 {
- "ver": "10.4.0",
+ "ver": "10.5.0",
  "date": "2026-12-25",
  "notes": [
+  "Dolny pasek menu na telefonie, sprawdzanie zgodności z plikiem XTB, święta giełdowe w asystencie, jedna karta noworoczna i automatyczna kopia na Androidzie",
   "Prostsze menu (reszta pod „Więcej”), Pulpit 5× szybszy, zwijane karty, kontrola zleceń przed zakupem i „List do siebie”",
   "Kalendarz terminów do telefonu, symulator „Co jeśli…?”, kamienie milowe, „Dlaczego ta spółka?” przy zleceniach, wynik po inflacji, przegląd kwartalny i nowy wygląd widżetu",
   "Asystent dnia zakupów krok po kroku, kontrola danych w ustawieniach, przełącznik „Moja / Wszystkie strategie”, kopia po zakupach, karta „Burza”, kontrola wykonania zleceń, wpłata z inflacją i jasny motyw",
   "Nowy typ konta OKI: ile mieści się w zwolnieniu 100 tys. zł, które pozycje go nie mają i szacunek podatku od wartości; artykuł „OKI a nasza strategia”",
-  "Nowy wygląd całej aplikacji, karta majątku na Pulpicie, zakładka Wydruki (8 raportów PDF, w tym raport strategii) i 6 nowych artykułów",
-  "Przy zleceniach strategii: link do teczki spółki i czerwone flagi (strata, ujemny kapitał, ryzyko bankructwa) — tylko informacja"
+  "Nowy wygląd całej aplikacji, karta majątku na Pulpicie, zakładka Wydruki (8 raportów PDF, w tym raport strategii) i 6 nowych artykułów"
  ]
 }
