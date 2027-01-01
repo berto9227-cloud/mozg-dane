@@ -1,12 +1,12 @@
 {
- "ver": "10.8.0",
+ "ver": "10.8.1",
  "date": "2026-12-25",
  "notes": [
+  "„Czy to normalne?” — porównanie wyniku na żywo z przedziałem z archiwum GPW",
   "Karta „Próba kryzysu”, koszt różnicy kupno/sprzedaż w zleceniach i przypomnienie o zwłoce zakupu",
   "Poprawka: skład „Pełnej siły 6+6” na żywo liczony dokładnie tak jak w teście (bufor Spokojnej siły)",
   "Ostrożniejsze, uczciwsze prognozy (bez wyjątkowego 2020 r.) i nowa karta „Koncentracja składu” w Mój portfel",
   "„Wiek wolności” — kiedy portfel pokryje Twoje wydatki, oraz „Plan dla rodziny” w PDF z osobami uposażonymi w IKE i IKZE",
-  "Dolny pasek menu na telefonie, sprawdzanie zgodności z plikiem XTB, święta giełdowe w asystencie, jedna karta noworoczna i automatyczna kopia na Androidzie",
-  "Prostsze menu (reszta pod „Więcej”), Pulpit 5× szybszy, zwijane karty, kontrola zleceń przed zakupem i „List do siebie”"
+  "Dolny pasek menu na telefonie, sprawdzanie zgodności z plikiem XTB, święta giełdowe w asystencie, jedna karta noworoczna i automatyczna kopia na Androidzie"
  ]
 }
