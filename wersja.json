@@ -1,11 +1,11 @@
 {
- "ver": "10.11.0",
+ "ver": "10.11.1",
  "date": "2026-12-25",
  "notes": [
+  "10.11.1: poprawna data danych na Pulpicie (święto 1 stycznia w indeksach świata nie przesuwa już daty).",
   "10.11.0: szybszy start na telefonie, ustawienie „Wielkość tekstu”, archiwum dawnych strategii, automatyczne testy kluczowych liczb.",
   "Tryb „Dzień zakupów”, 3 najważniejsze rzeczy na Pulpicie i ostrzeżenie o nieświeżych cenach",
   "Odhaczanie kupionych zleceń, test kopii na Androidzie, koszt wykonania na tle testu i roczny przegląd strategii",
-  "„Czy to normalne?” — porównanie wyniku na żywo z przedziałem z archiwum GPW",
-  "Karta „Próba kryzysu”, koszt różnicy kupno/sprzedaż w zleceniach i przypomnienie o zwłoce zakupu"
+  "„Czy to normalne?” — porównanie wyniku na żywo z przedziałem z archiwum GPW"
  ]
 }
